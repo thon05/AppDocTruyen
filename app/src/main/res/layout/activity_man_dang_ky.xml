@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/img"
+    android:gravity="center"
+    tools:context=".ManDangKy">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        app:cardCornerRadius="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/custom_radius2"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="30dp"
+                android:fontFamily="serif"
+                android:text="Đăng ký"
+                android:textColor="#3F51B5"
+                android:textSize="34sp"
+                android:textStyle="bold"></TextView>
+
+            <EditText
+                android:id="@+id/dkTaiKhoan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/custom_radius2"
+                android:drawableRight="@drawable/ic_taikhoan"
+                android:hint="Tài Khoản"
+                android:padding="10dp"></EditText>
+
+            <EditText
+                android:id="@+id/dkMatKhau"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/custom_radius2"
+                android:drawableRight="@drawable/ic_matkhau"
+                android:hint="Mật Khẩu"
+                android:padding="10dp"></EditText>
+
+            <EditText
+                android:id="@+id/dkEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/custom_radius2"
+                android:drawableRight="@drawable/ic_email"
+                android:hint="Email"
+                android:padding="10dp"></EditText>
+
+            <Button
+                android:id="@+id/dkDangKy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Đăng ký"
+                app:backgroundTint="#3F51B5"></Button>
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="#999999" />
+
+            <Button
+                android:id="@+id/dkDangNhap"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Trở về"
+                android:textSize="12sp"
+                app:backgroundTint="#3F51B5"></Button>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

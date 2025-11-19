@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppDocTruyen</string>
+    <string-array name="phan_quyen_array">
+        <item>Người dùng</item>
+        <item>Quản trị</item>
+    </string-array>
+</resources>
